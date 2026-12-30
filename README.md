@@ -1,13 +1,14 @@
-# Little Thai Sweet Studio — Luk Chup Prototype
+# Little Thai Sweet Studio — 3D Luk Chup
 
-Bilingual Thai/English mini cooking game. No build step or framework required.
+A browser-based 3D mini game built with Three.js. It uses a CDN module import, so an internet connection is required while playing.
 
-## Preview
-Open `index.html` in a modern browser. For local hosting, run `python -m http.server 8000` and visit `http://localhost:8000`.
+## Features
+- 3D sweets and ceramic serving plate
+- Drag sweets freely around the plate
+- Orbit camera by dragging empty space
+- Zoom with mouse wheel or on-screen controls
+- Shape, paint, glaze and plate stages
+- Thai / English interface
 
-## Deploy to Cloudflare Pages
-1. Upload the contents of this folder to a GitHub repository.
-2. Cloudflare Dashboard → Workers & Pages → Create → Pages → Connect to Git.
-3. Select the repository.
-4. Leave build command blank and set output directory to `/`.
-5. Deploy. Cloudflare will provide a `*.pages.dev` URL.
+## Deploy
+Replace the existing `index.html` in the GitHub repository with this one and commit the change. Cloudflare Pages will deploy the new version automatically. No build command is required; output directory is `/`.
